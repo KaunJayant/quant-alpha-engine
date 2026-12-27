@@ -1,0 +1,75 @@
+{
+  "source": "synthetic",
+  "folds": [
+    {
+      "last_train_horizon": "2022-02-24",
+      "first_test": "2022-02-25",
+      "train": 728,
+      "test": 784,
+      "xgboost": {
+        "accuracy": 0.4796,
+        "macro_f1": 0.312
+      },
+      "majority": {
+        "accuracy": 0.5357,
+        "macro_f1": 0.2326
+      }
+    },
+    {
+      "last_train_horizon": "2022-07-12",
+      "first_test": "2022-07-13",
+      "train": 1512,
+      "test": 784,
+      "xgboost": {
+        "accuracy": 0.5753,
+        "macro_f1": 0.3448
+      },
+      "majority": {
+        "accuracy": 0.574,
+        "macro_f1": 0.2431
+      }
+    },
+    {
+      "last_train_horizon": "2022-11-25",
+      "first_test": "2022-11-28",
+      "train": 2296,
+      "test": 784,
+      "xgboost": {
+        "accuracy": 0.4936,
+        "macro_f1": 0.2854
+      },
+      "majority": {
+        "accuracy": 0.6122,
+        "macro_f1": 0.2532
+      }
+    },
+    {
+      "last_train_horizon": "2023-04-12",
+      "first_test": "2023-04-13",
+      "train": 3080,
+      "test": 784,
+      "xgboost": {
+        "accuracy": 0.5587,
+        "macro_f1": 0.3327
+      },
+      "majority": {
+        "accuracy": 0.6276,
+        "macro_f1": 0.2571
+      }
+    },
+    {
+      "last_train_horizon": "2023-08-28",
+      "first_test": "2023-08-29",
+      "train": 3864,
+      "test": 784,
+      "xgboost": {
+        "accuracy": 0.514,
+        "macro_f1": 0.291
+      },
+      "majority": {
+        "accuracy": 0.5548,
+        "macro_f1": 0.2379
+      }
+    }
+  ]
+}
